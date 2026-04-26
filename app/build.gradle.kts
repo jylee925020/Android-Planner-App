@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.plannerapp"
+        applicationId = "com.jylee.checkplanner"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
