@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">PlannerApp</string>
+    <string name="app_name">체크 플래너</string>
+    <string name="widget_description">오늘의 할 일을 표시합니다.</string>
 </resources>

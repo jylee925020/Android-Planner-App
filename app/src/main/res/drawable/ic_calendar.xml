@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- 바깥 달력 테두리 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#333333"
+        android:strokeWidth="2"
+        android:pathData="M5,4 L19,4 Q21,4 21,6 L21,19 Q21,21 19,21 L5,21 Q3,21 3,19 L3,6 Q3,4 5,4 Z" />
+
+    <!-- 상단 바 -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M3,8 L21,8 L21,10 L3,10 Z" />
+
+    <!-- 고리 -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M7,2 L9,2 L9,6 L7,6 Z" />
+
+    <path
+        android:fillColor="#333333"
+        android:pathData="M15,2 L17,2 L17,6 L15,6 Z" />
+
+    <!-- 날짜 칸 점들 -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M7,13 L9,13 L9,15 L7,15 Z" />
+
+    <path
+        android:fillColor="#333333"
+        android:pathData="M11,13 L13,13 L13,15 L11,15 Z" />
+
+    <path
+        android:fillColor="#333333"
+        android:pathData="M15,13 L17,13 L17,15 L15,15 Z" />
+
+    <path
+        android:fillColor="#333333"
+        android:pathData="M7,17 L9,17 L9,19 L7,19 Z" />
+
+    <path
+        android:fillColor="#333333"
+        android:pathData="M11,17 L13,17 L13,19 L11,19 Z" />
+
+    <path
+        android:fillColor="#333333"
+        android:pathData="M15,17 L17,17 L17,19 L15,19 Z" />
+
+</vector>

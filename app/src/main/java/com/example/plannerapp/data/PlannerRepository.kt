@@ -85,7 +85,11 @@ class PlannerRepository(context: Context) {
         if (this == null) return PlannerSettings()
         return PlannerSettings(
             statusBarNotification = optBoolean("statusBarNotification", false),
-            lockScreenNotification = optBoolean("lockScreenNotification", false)
+            lockScreenNotification = optBoolean("lockScreenNotification", false),
+            persistentNotification = optBoolean("persistentNotification", true),
+            appThemeId = optString("appThemeId", DEFAULT_THEME_ID),
+            widgetThemeId = optString("widgetThemeId", DEFAULT_THEME_ID),
+            notificationPromptShown = optBoolean("notificationPromptShown", false)
         )
     }
 
@@ -135,5 +139,9 @@ class PlannerRepository(context: Context) {
         return JSONObject()
             .put("statusBarNotification", statusBarNotification)
             .put("lockScreenNotification", lockScreenNotification)
+            .put("persistentNotification", persistentNotification)
+            .put("appThemeId", appThemeId)
+            .put("widgetThemeId", widgetThemeId)
+            .put("notificationPromptShown", notificationPromptShown)
     }
 }

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/widget_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="오늘의 할 일"
+        android:textColor="#1F2328"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/widget_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#69707D"
+        android:textSize="12sp" />
+
+    <LinearLayout
+        android:id="@+id/widget_task_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/widget_left_column"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/widget_task_1"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_task_2"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_task_3"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_task_4"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_task_5"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_task_6"
+                style="@style/WidgetTaskText" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/widget_right_column"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/widget_task_7"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_task_8"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_task_9"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_task_10"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_task_11"
+                style="@style/WidgetTaskText" />
+
+            <TextView
+                android:id="@+id/widget_more"
+                style="@style/WidgetTaskText"
+                android:textColor="#69707D" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
